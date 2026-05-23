@@ -1,0 +1,32 @@
+{
+  "name": "mulmocast-agent",
+  "version": "1.0.0",
+  "description": "MulmoScript creation agent with plugin system",
+  "main": "src/agent.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file .env src/agent.ts",
+    "dev": "tsx watch --env-file .env src/agent.ts"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "agent",
+    "mulmocast"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@mozilla/readability": "^0.5.0",
+    "jsdom": "^24.0.0",
+    "mulmocast": "^2.1.15",
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.6",
+    "@types/node": "^20.10.6",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
